@@ -6,283 +6,255 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Gotam Jha | Trading Education</title>
+<meta name="description" content="Explore stock market education, trading fundamentals and market learning resources with Gotam Jha.">
 
-<meta name="description" content="Explore stock market learning resources, trading education and market knowledge with Gotam Jha. Join the Telegram community.">
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '2264344607820433');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2264344607820433&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #050b19;
-    color: #ffffff;
-    line-height: 1.6;
+font-family:Arial,sans-serif;
+background:#050b19;
+color:#fff;
+line-height:1.6;
 }
 
 :root {
-    --blue: #087cff;
-    --cyan: #00d4ff;
-    --dark: #050b19;
-    --card: #101d33;
+--blue:#087cff;
+--cyan:#00d4ff;
+--dark:#050b19;
+--card:#101d33;
 }
 
 header {
-    padding: 20px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #081326;
-    border-bottom: 1px solid #19365b;
+padding:20px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#081326;
+border-bottom:1px solid #19365b;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: 800;
-    color: #fff;
+font-size:25px;
+font-weight:800;
 }
 
-.logo span {
-    color: var(--cyan);
-}
+.logo span {color:var(--cyan);}
 
 .nav-btn {
-    background: var(--blue);
-    color: white;
-    padding: 11px 22px;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: bold;
+background:var(--blue);
+color:white;
+padding:11px 22px;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
 }
 
 .hero {
-    min-height: 620px;
-    padding: 100px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background:
-    radial-gradient(circle at top, #123d75 0%, transparent 55%),
-    linear-gradient(135deg, #071326, #030813);
+min-height:620px;
+padding:100px 8%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+radial-gradient(circle at top,#123d75 0%,transparent 55%),
+linear-gradient(135deg,#071326,#030813);
 }
 
-.hero-content {
-    max-width: 850px;
-}
+.hero-content {max-width:850px;}
 
 .tag {
-    display: inline-block;
-    padding: 8px 18px;
-    border: 1px solid var(--cyan);
-    border-radius: 30px;
-    color: var(--cyan);
-    margin-bottom: 25px;
-    font-size: 13px;
-    letter-spacing: 1px;
+display:inline-block;
+padding:8px 18px;
+border:1px solid var(--cyan);
+border-radius:30px;
+color:var(--cyan);
+margin-bottom:25px;
+font-size:13px;
+letter-spacing:1px;
 }
 
 .hero h1 {
-    font-size: clamp(40px, 7vw, 72px);
-    line-height: 1.15;
-    margin-bottom: 25px;
+font-size:clamp(40px,7vw,72px);
+line-height:1.15;
+margin-bottom:25px;
 }
 
-.hero h1 span {
-    color: var(--cyan);
-}
+.hero h1 span {color:var(--cyan);}
 
 .hero p {
-    color: #bdcce0;
-    font-size: 18px;
-    max-width: 650px;
-    margin: 0 auto 35px;
+color:#bdcce0;
+font-size:18px;
+max-width:650px;
+margin:0 auto 35px;
 }
 
 .telegram-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    background: linear-gradient(90deg, #087cff, #00baff);
-    padding: 17px 35px;
-    border-radius: 50px;
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
-    font-weight: bold;
-    box-shadow: 0 8px 30px #087cff55;
-    transition: .3s;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+background:linear-gradient(90deg,#087cff,#00baff);
+padding:17px 35px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+box-shadow:0 8px 30px #087cff55;
+transition:.3s;
 }
 
 .telegram-btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 35px #00baff66;
-}
-
-.telegram-btn svg {
-    width: 23px;
-    height: 23px;
-    fill: white;
+transform:translateY(-4px);
 }
 
 .note {
-    color: #8295ae;
-    font-size: 12px;
-    margin-top: 18px;
+color:#8295ae;
+font-size:12px;
+margin-top:18px;
 }
 
-section {
-    padding: 80px 8%;
-}
+section {padding:80px 8%;}
 
 .section-title {
-    text-align: center;
-    margin-bottom: 45px;
+text-align:center;
+margin-bottom:45px;
 }
 
 .section-title h2 {
-    font-size: 35px;
-    margin-bottom: 12px;
+font-size:35px;
+margin-bottom:12px;
 }
 
-.section-title span {
-    color: var(--cyan);
-}
+.section-title span {color:var(--cyan);}
 
-.section-title p {
-    color: #9eafc5;
-}
+.section-title p {color:#9eafc5;}
 
 .cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
 }
 
 .card {
-    padding: 30px;
-    background: var(--card);
-    border: 1px solid #1c385a;
-    border-radius: 18px;
-    transition: .3s;
+padding:30px;
+background:var(--card);
+border:1px solid #1c385a;
+border-radius:18px;
+transition:.3s;
 }
 
 .card:hover {
-    border-color: var(--cyan);
-    transform: translateY(-5px);
+border-color:var(--cyan);
+transform:translateY(-5px);
 }
 
 .card .icon {
-    font-size: 35px;
-    margin-bottom: 15px;
+font-size:35px;
+margin-bottom:15px;
 }
 
 .card h3 {
-    margin-bottom: 12px;
-    font-size: 20px;
+margin-bottom:12px;
+font-size:20px;
 }
 
 .card p {
-    color: #a9bad0;
-    font-size: 14px;
+color:#a9bad0;
+font-size:14px;
 }
 
 .about {
-    background: #091529;
-    text-align: center;
+background:#091529;
+text-align:center;
 }
 
 .about-content {
-    max-width: 800px;
-    margin: auto;
+max-width:800px;
+margin:auto;
 }
 
 .about h2 {
-    font-size: 36px;
-    margin-bottom: 20px;
+font-size:36px;
+margin-bottom:20px;
 }
 
 .about p {
-    color: #b7c7da;
-    margin-bottom: 25px;
+color:#b7c7da;
+margin-bottom:25px;
 }
 
 .join-section {
-    text-align: center;
-    background:
-    radial-gradient(circle, #123d75, #050b19 70%);
+text-align:center;
+background:radial-gradient(circle,#123d75,#050b19 70%);
 }
 
 .join-section h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
+font-size:38px;
+margin-bottom:15px;
 }
 
 .join-section p {
-    color: #bdcce0;
-    margin-bottom: 30px;
+color:#bdcce0;
+margin-bottom:30px;
 }
 
 footer {
-    padding: 28px 7%;
-    background: #030813;
-    text-align: center;
-    color: #8798af;
-    font-size: 13px;
-    border-top: 1px solid #18304f;
+padding:28px 7%;
+background:#030813;
+text-align:center;
+color:#8798af;
+font-size:13px;
+border-top:1px solid #18304f;
 }
 
 .disclaimer {
-    max-width: 850px;
-    margin: 20px auto 0;
-    font-size: 12px;
-    color: #8191a6;
+max-width:850px;
+margin:20px auto 0;
+font-size:12px;
+color:#8191a6;
 }
 
-@media(max-width: 768px) {
-    header {
-        padding: 17px 5%;
-    }
-
-    .logo {
-        font-size: 20px;
-    }
-
-    .nav-btn {
-        padding: 9px 14px;
-        font-size: 12px;
-    }
-
-    .hero {
-        min-height: 550px;
-        padding: 75px 6%;
-    }
-
-    .hero p {
-        font-size: 16px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 60px 6%;
-    }
-
-    .section-title h2,
-    .about h2,
-    .join-section h2 {
-        font-size: 29px;
-    }
+@media(max-width:768px) {
+header {padding:17px 5%;}
+.logo {font-size:20px;}
+.nav-btn {padding:9px 14px;font-size:12px;}
+.hero {min-height:550px;padding:75px 6%;}
+.hero p {font-size:16px;}
+.cards {grid-template-columns:1fr;}
+section {padding:60px 6%;}
+.section-title h2,.about h2,.join-section h2 {
+font-size:29px;
+}
 }
 </style>
 </head>
@@ -290,154 +262,153 @@ footer {
 <body>
 
 <header>
-    <div class="logo">GOTAM <span>JHA</span></div>
+<div class="logo">GOTAM <span>JHA</span></div>
 
-    <a class="nav-btn" href="https://t.me/+wlkm9YSaO2k5OTRl"
-       target="_blank" rel="noopener noreferrer">
-       Join Telegram
-    </a>
+<a class="nav-btn telegram-join"
+href="https://t.me/+wlkm9YSaO2k5OTRl"
+target="_blank" rel="noopener noreferrer">
+Join Telegram
+</a>
 </header>
 
 <!-- HERO SECTION -->
 <section class="hero">
-    <div class="hero-content">
+<div class="hero-content">
 
-        <div class="tag">TRADING EDUCATION COMMUNITY</div>
+<div class="tag">TRADING EDUCATION COMMUNITY</div>
 
-        <h1>
-            Learn & Explore<br>
-            <span>Stock Market Education</span>
-        </h1>
+<h1>
+Learn & Explore<br>
+<span>Stock Market Education</span>
+</h1>
 
-        <p>
-            Explore stock market concepts, trading fundamentals,
-            market awareness and educational resources with
-            Gotam Jha.
-        </p>
+<p>
+Explore stock market concepts, trading fundamentals,
+market awareness and educational resources with Gotam Jha.
+</p>
 
-        <a class="telegram-btn"
-           href="https://t.me/+wlkm9YSaO2k5OTRl"
-           target="_blank"
-           rel="noopener noreferrer">
+<a class="telegram-btn telegram-join"
+href="https://t.me/+wlkm9YSaO2k5OTRl"
+target="_blank" rel="noopener noreferrer">
+✈ JOIN TELEGRAM COMMUNITY
+</a>
 
-            <svg viewBox="0 0 24 24">
-                <path d="M21.5 3.5L18.3 20c-.24 1.16-.86 1.45-1.74.9l-4.8-3.55-2.32 2.24c-.25.25-.46.46-.94.46l.34-4.88 8.9-8.04c.39-.34-.09-.53-.6-.19L6.15 13.9l-4.66-1.46c-1.01-.32-1.03-1.01.21-1.5L20.1 3.3c.85-.31 1.6.2 1.4.2z"/>
-            </svg>
+<div class="note">
+Join the community to explore educational updates.
+</div>
 
-            JOIN TELEGRAM COMMUNITY
-        </a>
-
-        <div class="note">
-            Join the community to explore educational updates.
-        </div>
-
-    </div>
+</div>
 </section>
 
 <!-- LEARNING SECTION -->
 <section>
 
-    <div class="section-title">
-        <h2>Explore <span>Learning Topics</span></h2>
-        <p>Build your understanding of stock market concepts.</p>
-    </div>
+<div class="section-title">
+<h2>Explore <span>Learning Topics</span></h2>
+<p>Build your understanding of stock market concepts.</p>
+</div>
 
-    <div class="cards">
+<div class="cards">
 
-        <div class="card">
-            <div class="icon">📊</div>
-            <h3>Market Basics</h3>
-            <p>
-                Understand stock market terminology,
-                market structure and trading fundamentals.
-            </p>
-        </div>
+<div class="card">
+<div class="icon">📊</div>
+<h3>Market Basics</h3>
+<p>
+Understand stock market terminology,
+market structure and trading fundamentals.
+</p>
+</div>
 
-        <div class="card">
-            <div class="icon">📈</div>
-            <h3>Technical Analysis</h3>
-            <p>
-                Explore charts, indicators, price movements
-                and technical analysis concepts.
-            </p>
-        </div>
+<div class="card">
+<div class="icon">📈</div>
+<h3>Technical Analysis</h3>
+<p>
+Explore charts, indicators, price movements
+and technical analysis concepts.
+</p>
+</div>
 
-        <div class="card">
-            <div class="icon">📚</div>
-            <h3>Trading Education</h3>
-            <p>
-                Learn about trading strategies, risk awareness
-                and market-related educational topics.
-            </p>
-        </div>
+<div class="card">
+<div class="icon">📚</div>
+<h3>Trading Education</h3>
+<p>
+Learn about trading strategies, risk awareness
+and market-related educational topics.
+</p>
+</div>
 
-    </div>
-
+</div>
 </section>
 
 <!-- ABOUT SECTION -->
 <section class="about">
 
-    <div class="about-content">
+<div class="about-content">
 
-        <h2>About <span style="color:#00d4ff">Gotam Jha</span></h2>
+<h2>About <span style="color:#00d4ff">Gotam Jha</span></h2>
 
-        <p>
-            Welcome to the Gotam Jha educational platform.
-            This community focuses on sharing stock market
-            knowledge, trading concepts and educational
-            information for people interested in learning
-            about financial markets.
-        </p>
+<p>
+Welcome to the Gotam Jha educational platform.
+This community focuses on sharing stock market
+knowledge, trading concepts and educational
+information for people interested in learning
+about financial markets.
+</p>
 
-        <a class="telegram-btn"
-           href="https://t.me/+wlkm9YSaO2k5OTRl"
-           target="_blank"
-           rel="noopener noreferrer">
-           Join Our Telegram
-        </a>
+<a class="telegram-btn telegram-join"
+href="https://t.me/+wlkm9YSaO2k5OTRl"
+target="_blank" rel="noopener noreferrer">
+Join Our Telegram
+</a>
 
-    </div>
-
+</div>
 </section>
 
-<!-- TELEGRAM CTA -->
+<!-- FINAL CTA -->
 <section class="join-section">
 
-    <h2>Join Our Telegram Community</h2>
+<h2>Join Our Telegram Community</h2>
 
-    <p>
-        Stay connected and explore stock market
-        educational content and updates.
-    </p>
+<p>
+Stay connected and explore stock market
+educational content and updates.
+</p>
 
-    <a class="telegram-btn"
-       href="https://t.me/+wlkm9YSaO2k5OTRl"
-       target="_blank"
-       rel="noopener noreferrer">
-       ✈ JOIN TELEGRAM NOW
-    </a>
+<a class="telegram-btn telegram-join"
+href="https://t.me/+wlkm9YSaO2k5OTRl"
+target="_blank" rel="noopener noreferrer">
+✈ JOIN TELEGRAM NOW
+</a>
 
-    <div class="disclaimer">
-        Educational purposes only. Stock market investments
-        are subject to market risks. This page does not promise
-        profits or guaranteed returns. Please conduct your own
-        research before making financial decisions.
-    </div>
+<div class="disclaimer">
+Educational purposes only. Stock market investments
+are subject to market risks. This page does not promise
+profits or guaranteed returns. Please conduct your own
+research before making financial decisions.
+</div>
 
 </section>
 
 <footer>
-
-    <h3>GOTAM JHA</h3>
-
-    <p>Trading & Stock Market Education</p>
-
-    <p style="margin-top:12px">
-        © 2026 Gotam Jha. All Rights Reserved.
-    </p>
-
+<h3>GOTAM JHA</h3>
+<p>Trading & Stock Market Education</p>
+<p style="margin-top:12px">
+© 2026 Gotam Jha. All Rights Reserved.
+</p>
 </footer>
+
+<!-- TELEGRAM CONTACT EVENT TRACKING -->
+<script>
+document.querySelectorAll('.telegram-join').forEach(function(button) {
+    button.addEventListener('click', function() {
+
+        if (typeof fbq === 'function') {
+            fbq('track', 'Contact');
+        }
+
+    });
+});
+</script>
 
 </body>
 </html>
